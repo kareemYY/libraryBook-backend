@@ -11,4 +11,7 @@ public interface CheckoutRepository extends JpaRepository<Checkout,Long> {
     Checkout findByUserEmailAndBookId(String userEmail, Long bookId);
 
     List<Checkout> findBookByUserEmail(String userEmail);
+
+
+    void deleteAllByBookId(Long bookId);
 }
